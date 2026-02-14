@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Path Pro - Кесиптик Жол</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://fav.farm/🚀">
+</head>
+<body>
+    <div class="background-blobs"></div> <div class="container">
+        <header class="animate-top">
+            <h1>Skill Path <span>Explorer</span></h1>
+            <p>Өзүңө жаккан багытты танда жана өнүгүү жолуңду көр</p>
+        </header>
+
+        <div class="cards-container" id="main-menu">
+            <div class="card fade-in" onclick="showPath('frontend')">
+                <div class="icon">🎨</div>
+                <h2>Frontend</h2>
+                <p>Интерфейс жана дизайн дүйнөсү</p>
+            </div>
+            <div class="card fade-in" onclick="showPath('backend')">
+                <div class="icon">⚙️</div>
+                <h2>Backend</h2>
+                <p>Сервер жана маалыматтар базасы</p>
+            </div>
+            <div class="card fade-in" onclick="showPath('mobile')">
+                <div class="icon">📱</div>
+                <h2>Mobile Dev</h2>
+                <p>iOS жана Android тиркемелери</p>
+            </div>
+        </div>
+
+        <div id="roadmap-area" class="hidden">
+            <div class="roadmap-header">
+                <button class="back-btn" onclick="goBack()">← Артка</button>
+                <h2 id="path-title">Жол картасы</h2>
+            </div>
+            <div id="path-list" class="path-timeline">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

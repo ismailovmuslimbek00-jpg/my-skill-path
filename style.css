@@ -1,0 +1,185 @@
+:root {
+    --primary: #00f2fe;
+    --secondary: #4facfe;
+    --glass: rgba(255, 255, 255, 0.1);
+    --text: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0a0e17;
+    color: var(--text);
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Фондогу кооз тегеректер */
+.background-blobs {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at 20% 30%, #4facfe 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, #00f2fe 0%, transparent 40%);
+    filter: blur(80px);
+    opacity: 0.5;
+    animation: pulse 10s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 span { color: var(--primary); text-shadow: 0 0 15px var(--primary); }
+
+/* Карточкалар */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px 20px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border-color: var(--primary);
+}
+
+.icon { font-size: 50px; margin-bottom: 15px; }
+
+/* Жол картасынын дизайны */
+.path-timeline {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.step {
+    background: var(--glass);
+    padding: 20px 40px;
+    border-radius: 50px;
+    width: 80%;
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideIn 0.5s forwards;
+    border-left: 5px solid var(--primary);
+}
+
+@keyframes slideIn {
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.hidden { display: none; }
+
+.back-btn {
+    background: none;
+    border: 2px solid var(--primary);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-btn:hover { background: var(--primary); color: #000; }
+.step-content h3 {
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.step-content p {
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #4facfe;
+    text-decoration: none;
+    font-size: 0.8rem;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.learn-more:hover {
+    border-bottom: 1px solid #4facfe;
+    letter-spacing: 1px;
+}
+.step {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 242, 254, 0.3);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: left; /* Текст сол тараптан башталат */
+    transition: 0.3s;
+}
+
+.step:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.2);
+}
+
+.step h3 {
+    margin: 0 0 10px 0;
+    color: var(--primary);
+    font-size: 1.4rem;
+}
+
+.step p {
+    margin: 0 0 15px 0;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+.learn-more {
+    display: inline-block;
+    padding: 8px 20px;
+    background: var(--primary);
+    color: #000;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.learn-more:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px var(--primary);
+}
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 30px rgba(0, 242, 254, 0.5); /* Жаркыроо эффекти */
+    border-color: var(--primary);
+    transition: 0.4s ease-in-out;
+}
